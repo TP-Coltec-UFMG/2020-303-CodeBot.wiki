@@ -1,4 +1,4 @@
-## Navigate:
+## Navegação:
 
-1. [[Home]]
-2. [[Code Documentation]]
+1. [[Página inicial]]
+2. [[Documentação do código]]
