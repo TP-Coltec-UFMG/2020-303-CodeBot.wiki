@@ -163,4 +163,4 @@ Os atributos das tags controlam várias propriedades dos respectivos elementos, 
 
 Com esse sistema poderoso, designar telas da interface fica mais fácil e simples. Exemplo de tela simples:
 
-<img src="https://github.com/TP-Coltec-UFMG/codebot/blob/main/wiki-imgs/img1.png" alt="Screenshot da janela da aplicação" width="700">
+<img src="https://github.com/TP-Coltec-UFMG/codebot/blob/main/wiki-imgs/img-1.png" alt="Screenshot da janela da aplicação" width="700">
