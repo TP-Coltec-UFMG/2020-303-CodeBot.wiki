@@ -1,1 +1,1 @@
-Back to [[Home]].
+Voltar à [[Home]].
