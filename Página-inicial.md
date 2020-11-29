@@ -4,4 +4,4 @@ Esta é a pagina inicial da Wiki do Codebot.
 
 ## Tabela de conteúdos:
 
-1. [[Documentacao codigo]]
+1. [[Documentacão do código]]
